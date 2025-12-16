@@ -1,0 +1,11 @@
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/e_commerce/ejb/JakartaRestConfiguration.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/entities/Client.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/entities/Commande.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/entities/LigneCommande.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/entities/Paiement.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/entities/Produit.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/session/ClientSessionBean.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/session/CommandeSessionBean.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/session/InitDataBean.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/session/PaiementSessionBean.java
+/home/xps/Documents/TC/E_commerce-ejb/src/main/java/com/ecommerce/session/ProduitSessionBean.java

@@ -1,0 +1,11 @@
+com/ecommerce/entities/Commande.class
+com/ecommerce/entities/Paiement.class
+com/ecommerce/entities/LigneCommande.class
+com/ecommerce/session/ProduitSessionBean.class
+com/ecommerce/session/InitDataBean.class
+com/ecommerce/entities/Produit.class
+com/ecommerce/session/PaiementSessionBean.class
+com/ecommerce/session/ClientSessionBean.class
+com/ecommerce/e_commerce/ejb/JakartaRestConfiguration.class
+com/ecommerce/session/CommandeSessionBean.class
+com/ecommerce/entities/Client.class

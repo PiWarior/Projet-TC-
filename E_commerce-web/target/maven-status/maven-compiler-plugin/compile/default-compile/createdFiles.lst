@@ -1,0 +1,4 @@
+com/ecommerce/web/servlets/ProduitServlet.class
+com/ecommerce/e_commerce/web/resources/JakartaEE11Resource.class
+com/ecommerce/e_commerce/web/JakartaRestConfiguration.class
+com/ecommerce/web/servlets/AjouterProduitServlet.class
